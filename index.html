@@ -1,203 +1,621 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090d15">
 
-  <meta name="description" content="AimTheory - Biblioteca de pixels, smokes e molotovs para Counter-Strike 2.">
+<meta charset="UTF-8">
 
-  <title>AimTheory — CS2 Lineup Database</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#090d15">
+
+
+
+<meta name="description" content="AimTheory - Biblioteca de pixels, smokes e molotovs para Counter-Strike 2.">
+
+
+
+<title>AimTheory — CS2 Lineup Database</title>
+
+
+
+<link rel="stylesheet" href="style.css">
+
 </head>
+
+
 
 <body>
 
+
+
 <header class="header">
 
-  <a href="#inicio" class="logo">
-    AIM<span>THEORY</span>
-    <small>CS2 LINEUP DATABASE</small>
-  </a>
 
-  <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">
-    ☰
-  </button>
 
-  <nav id="nav">
-    <a href="#inicio">Início</a>
-    <a href="#lineups">Lineups</a>
-    <a href="#dust2">Dust2</a>
-    <a href="#mirage">Mirage</a>
-    <a href="#favoritos">Favoritos</a>
-  </nav>
+<a href="#inicio" class="logo">
+
+AIM<span>THEORY</span>
+
+<small>CS2 LINEUP DATABASE</small>
+
+</a>
+
+
+
+<button class="menu-btn" id="menuBtn" aria-label="Abrir menu">
+
+☰
+
+</button>
+
+
+
+<nav id="nav">
+
+<a href="#inicio">Início</a>
+
+<a href="#lineups">Lineups</a>
+
+<a href="#dust2">Dust2</a>
+
+<a href="#mirage">Mirage</a>
+
+<a href="#favoritos">Favoritos</a>
+
+</nav>
+
+
 
 </header>
 
+
+
 <main>
 
-  <!-- HERO -->
-
-  <section class="hero" id="inicio">
-
-    <div class="hero-content">
-
-      <span class="eyebrow">
-        COUNTER-STRIKE 2 / GRENADE DATABASE
-      </span>
-
-      <h1>
-        EVERY PIXEL<br>
-        <span>MATTERS.</span>
-      </h1>
-
-      <p>
-        Encontre os pixels certos, aprenda smokes,
-        flashbangs e molotovs e domine cada detalhe do CS2.
-      </p>
-
-      <a href="#lineups" class="primary-btn">
-        EXPLORAR LINEUPS ↗
-      </a>
-
-      <div class="hero-info">
-        <span>02 MAPAS</span>
-        <span>03 GRANADAS</span>
-        <span>16 TUTORIAIS</span>
-      </div>
-
-    </div>
-
-    <div class="hero-graphic">
-
-      <div class="target">
-        <div class="target-inner">+</div>
-      </div>
-
-      <span class="graphic-label">
-        PRECISION IS EVERYTHING
-      </span>
-
-    </div>
-
-  </section>
 
 
-  <!-- MAPAS -->
-
-  <section class="section map-section">
-
-    <div class="section-heading">
-
-      <div>
-        <span class="eyebrow">SELECT YOUR MAP</span>
-        <h2>Escolha seu mapa</h2>
-      </div>
-
-    </div>
-
-    <div class="map-grid">
-
-      <a href="#lineups" class="map-card dust2" data-map-link="Dust2">
-
-        <div>
-          <span class="map-number">MAP 001</span>
-          <h3>DUST2</h3>
-          <p>Smokes, Flashbangs e Molotovs</p>
-        </div>
-
-        <span class="map-arrow">↗</span>
-
-      </a>
-
-      <a href="#lineups" class="map-card mirage" data-map-link="Mirage">
-
-        <div>
-          <span class="map-number">MAP 002</span>
-          <h3>MIRAGE</h3>
-          <p>Smokes</p>
-        </div>
-
-        <span class="map-arrow">↗</span>
-
-      </a>
-
-    </div>
-
-  </section>
+<!-- HERO -->
 
 
-  <!-- LINEUPS -->
 
-  <section class="section" id="lineups">
-
-    <div class="section-heading">
-
-      <div>
-        <span class="eyebrow">LINEUP DATABASE</span>
-        <h2>Biblioteca de granadas</h2>
-        <p>Encontre o pixel que você precisa.</p>
-      </div>
-
-      <span class="database-label">
-        CS2 / DATABASE
-      </span>
-
-    </div>
-
-    <div class="filters">
-
-      <input
-        id="search"
-        type="search"
-        placeholder="Pesquisar lineup..."
-      >
-
-      <select id="mapFilter">
-        <option value="Todos">Todos os mapas</option>
-        <option value="Dust2">Dust2</option>
-        <option value="Mirage">Mirage</option>
-      </select>
-
-      <select id="typeFilter">
-        <option value="Todos">Todas as granadas</option>
-        <option value="Smoke">Smoke</option>
-        <option value="Flashbang">Flashbang</option>
-        <option value="Molotov">Molotov</option>
-      </select>
-
-    </div>
-
-    <div class="results-info">
-      <span id="resultCount">16 LINEUPS</span>
-      <span>TUTORIAIS EM VÍDEO / MP4</span>
-    </div>
-
-    <div class="lineup-grid" id="lineupGrid"></div>
-
-  </section>
+<section class="hero" id="inicio">
 
 
-  <!-- FAVORITOS -->
 
-  <section class="section favorite-section" id="favoritos">
-
-    <div class="section-heading">
-
-      <div>
-        <span class="eyebrow">YOUR SAVED LINEUPS</span>
-        <h2>Seus favoritos</h2>
-        <p>Guarde os pixels que deseja treinar.</p>
-      </div>
-
-    </div>
-
-    <div class="lineup-grid" id="favoritesGrid"></div>
-
-  </section>
+<div class="hero-content">
 
 
-  <!-- CTA -->
 
-  <section class="cta
+<span class="eyebrow">
+
+COUNTER-STRIKE 2 / GRENADE DATABASE
+
+</span>
+
+
+
+<h1>
+
+EVERY PIXEL<br>
+
+<span>MATTERS.</span>
+
+</h1>
+
+
+
+<p>
+
+Encontre os pixels certos, aprenda smokes,
+
+flashbangs e molotovs e domine cada detalhe do CS2.
+
+</p>
+
+
+
+<a href="#lineups" class="primary-btn">
+
+EXPLORAR LINEUPS ↗
+
+</a>
+
+
+
+<div class="hero-info">
+
+<span>02 MAPAS</span>
+
+<span>03 GRANADAS</span>
+
+<span>16 TUTORIAIS</span>
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="hero-graphic">
+
+
+
+<div class="target">
+
+<div class="target-inner">+</div>
+
+</div>
+
+
+
+<span class="graphic-label">
+
+PRECISION IS EVERYTHING
+
+</span>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+<!-- MAPAS -->
+
+
+
+<section class="section map-section">
+
+
+
+<div class="section-heading">
+
+
+
+<div>
+
+<span class="eyebrow">SELECT YOUR MAP</span>
+
+<h2>Escolha seu mapa</h2>
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="map-grid">
+
+
+
+<a href="#lineups" class="map-card dust2" data-map-link="Dust2">
+
+
+
+<div>
+
+<span class="map-number">MAP 001</span>
+
+<h3>DUST2</h3>
+
+<p>Smokes, Flashbangs e Molotovs</p>
+
+</div>
+
+
+
+<span class="map-arrow">↗</span>
+
+
+
+</a>
+
+
+
+<a href="#lineups" class="map-card mirage" data-map-link="Mirage">
+
+
+
+<div>
+
+<span class="map-number">MAP 002</span>
+
+<h3>MIRAGE</h3>
+
+<p>Smokes</p>
+
+</div>
+
+
+
+<span class="map-arrow">↗</span>
+
+
+
+</a>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+<!-- LINEUPS -->
+
+
+
+<section class="section" id="lineups">
+
+
+
+<div class="section-heading">
+
+
+
+<div>
+
+<span class="eyebrow">LINEUP DATABASE</span>
+
+<h2>Biblioteca de granadas</h2>
+
+<p>Encontre o pixel que você precisa.</p>
+
+</div>
+
+
+
+<span class="database-label">
+
+CS2 / DATABASE
+
+</span>
+
+
+
+</div>
+
+
+
+<div class="filters">
+
+
+
+<input
+
+id="search"
+
+type="search"
+
+placeholder="Pesquisar lineup..."
+
+>
+
+
+
+<select id="mapFilter">
+
+<option value="Todos">Todos os mapas</option>
+
+<option value="Dust2">Dust2</option>
+
+<option value="Mirage">Mirage</option>
+
+</select>
+
+
+
+<select id="typeFilter">
+
+<option value="Todos">Todas as granadas</option>
+
+<option value="Smoke">Smoke</option>
+
+<option value="Flashbang">Flashbang</option>
+
+<option value="Molotov">Molotov</option>
+
+</select>
+
+
+
+</div>
+
+
+
+<div class="results-info">
+
+<span id="resultCount">16 LINEUPS</span>
+
+<span>TUTORIAIS EM VÍDEO / MP4</span>
+
+</div>
+
+
+
+<div class="lineup-grid" id="lineupGrid"></div>
+
+
+
+</section>
+
+
+
+
+
+<!-- FAVORITOS -->
+
+
+
+<section class="section favorite-section" id="favoritos">
+
+
+
+<div class="section-heading">
+
+
+
+<div>
+
+<span class="eyebrow">YOUR SAVED LINEUPS</span>
+
+<h2>Seus favoritos</h2>
+
+<p>Guarde os pixels que deseja treinar.</p>
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="lineup-grid" id="favoritesGrid"></div>
+
+
+
+</section>
+
+
+
+
+
+<!-- CTA -->
+
+
+
+<section class="cta-section">
+
+
+
+<span class="eyebrow">AIMTHEORY / CS2</span>
+
+
+
+<h2>O detalhe faz a diferença.</h2>
+
+
+
+<p>
+
+Aprenda o pixel. Domine a granada. Controle o mapa.
+
+</p>
+
+
+
+<a href="#lineups" class="primary-btn">
+
+ENCONTRAR LINEUPS ↗
+
+</a>
+
+
+
+</section>
+
+
+
+</main>
+
+
+
+
+
+<!-- MODAL DO TUTORIAL -->
+
+
+
+<div class="modal" id="videoModal" aria-hidden="true">
+
+
+
+<div class="modal-content">
+
+
+
+<button class="close-modal" id="closeModal" aria-label="Fechar">
+
+×
+
+</button>
+
+
+
+<span class="eyebrow">
+
+AIMTHEORY / TUTORIAL
+
+</span>
+
+
+
+<h2 id="modalTitle"></h2>
+
+
+
+<div class="video-wrapper">
+
+
+
+<video
+
+id="tutorialVideo"
+
+controls
+
+playsinline
+
+preload="metadata"
+
+>
+
+Seu navegador não suporta vídeos HTML5.
+
+</video>
+
+
+
+</div>
+
+
+
+<div class="tutorial-info">
+
+
+
+<div>
+
+<span class="info-label">MAPA</span>
+
+<strong id="modalMap"></strong>
+
+</div>
+
+
+
+<div>
+
+<span class="info-label">GRANADA</span>
+
+<strong id="modalType"></strong>
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="tutorial-description">
+
+
+
+<h3>Como executar</h3>
+
+
+
+<ol id="modalSteps"></ol>
+
+
+
+</div>
+
+
+
+<div class="pixel-section">
+
+
+
+<h3>Referência do pixel</h3>
+
+
+
+<img
+
+id="modalPixel"
+
+src=""
+
+alt="Referência do pixel"
+
+>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<!-- FOOTER -->
+
+
+
+<footer>
+
+
+
+<a href="#inicio" class="logo">
+
+AIM<span>THEORY</span>
+
+</a>
+
+
+
+<p>
+
+Uma biblioteca independente para jogadores de Counter-Strike 2.
+
+</p>
+
+
+
+<small>
+
+© 2026 AIMTHEORY — PROJETO INDEPENDENTE.
+
+</small>
+
+
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+
+
+</body>
+
+</html>
